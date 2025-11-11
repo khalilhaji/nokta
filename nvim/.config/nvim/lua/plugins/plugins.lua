@@ -1,8 +1,14 @@
 return {
   {
-    "ellisonleao/gruvbox.nvim",
+    "catppuccin/nvim",
+    name = "catppuccin",
     priority = 1000,
-    config = true,
+    config = function()
+      require('catppuccin').setup({
+        transparent_background = true,
+        auto_integrations = true
+      })
+    end
   },
   {
     "hrsh7th/nvim-cmp",
@@ -108,25 +114,6 @@ return {
     config = function ()
       require("mason").setup()
       require("mason-lspconfig").setup()
-      require("mason-lspconfig").setup_handlers {
-        function (server_name)
-          local capabilities = require("cmp_nvim_lsp").default_capabilities()
-          require("lspconfig")[server_name].setup {
-            capabilities = capabilities
-          }
-        end,
-        ["lua_ls"] = function ()
-          require("lspconfig")["lua_ls"].setup {
-            settings = {
-              Lua = {
-                diagnostics = {
-                  globals = { "vim" }
-                }
-              }
-            }
-          }
-        end,
-      }
 
       vim.keymap.set('n', '<leader>ca', vim.lsp.buf.code_action)
       vim.keymap.set('n', '<leader>d', vim.lsp.buf.definition)
@@ -141,7 +128,7 @@ return {
     opts = {
       options = {
         icons_enabled = true,
-        theme = 'gruvbox',
+        theme = 'auto',
         component_separators = { left = '', right = ''},
         section_separators = { left = '', right = ''},
         disabled_filetypes = {

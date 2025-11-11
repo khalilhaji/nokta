@@ -1,2 +1,5 @@
+PACKAGES := nvim/ tmux/ ghostty/ bin/
 install:
-	stow -t ~ nvim/ tmux/ ghostty/ bin/
+	stow -t ~ $(PACKAGES)
+uninstall:
+	stow -t ~ -D $(PACKAGES)

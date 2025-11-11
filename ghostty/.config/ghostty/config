@@ -1,5 +1,5 @@
 font-family = FiraCode Nerd Font
-theme = GruvboxDark
+theme = Catppuccin Mocha
 mouse-hide-while-typing=true
 
 # usize max value
@@ -11,7 +11,4 @@ background-opacity = 0.95
 background-blur-radius = 20
 
 macos-titlebar-style = transparent
-macos-icon = custom-style
-macos-icon-frame = beige
-macos-icon-ghost-color = white
-macos-icon-screen-color = purple
+macos-icon = retro
