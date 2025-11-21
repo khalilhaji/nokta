@@ -12,3 +12,5 @@ background-blur-radius = 20
 
 macos-titlebar-style = transparent
 macos-icon = retro
+keybind = shift+enter=text:\x1b\r
+
