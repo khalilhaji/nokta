@@ -1,4 +1,4 @@
-font-family = FiraCode Nerd Font
+font-family = FiraCode Nerd Font Mono
 theme = Catppuccin Mocha
 mouse-hide-while-typing=true
 
@@ -7,7 +7,7 @@ mouse-hide-while-typing=true
 # https://doc.rust-lang.org/std/usize/constant.MAX.html
 scrollback-limit=18446744073709551615
 
-background-opacity = 0.95
+background-opacity = 0.9
 background-blur-radius = 20
 
 macos-titlebar-style = transparent
